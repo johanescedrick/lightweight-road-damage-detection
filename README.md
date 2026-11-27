@@ -1,0 +1,1 @@
+# Lightweight Road Damage Detection in Indonesia: Training Custom CNNs from Scratch and Optimizing Models for Embedded Systems
